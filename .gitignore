@@ -1,0 +1,16 @@
+bin/
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.obj
+*.exe
+*.out
+*.dSYM/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
